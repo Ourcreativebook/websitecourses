@@ -73,6 +73,7 @@
             display: flex;
             align-items: center;
             gap: 15px;
+            flex-wrap: wrap;
         }
         .badge {
             background: #04AA6D;
@@ -159,7 +160,7 @@
             border-radius: 6px;
             color: white;
             cursor: pointer;
-            margin-top: 8px;
+            margin: 5px 5px 0 0;
         }
         .answer {
             display: none;
@@ -260,98 +261,32 @@
         <div class="module-content">
             <p><strong>What you'll learn:</strong> Structure web pages, create forms, embed media, build navigation. This is the skeleton of every website.</p>
             
-            <!-- Week 1 -->
             <div class="week">
                 <h3>📅 Week 1: HTML Foundations</h3>
                 <div class="day-grid">
-                    <div class="day-card">
-                        <h4>Day 1: Basic Structure</h4>
-                        <p>HTML tags, elements, attributes, page structure</p>
-                        <a href="https://www.w3schools.com/html/html_intro.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
-                    <div class="day-card">
-                        <h4>Day 2: Text & Formatting</h4>
-                        <p>Headings, paragraphs, lists, bold, italic</p>
-                        <a href="https://www.w3schools.com/html/html_basic.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
-                    <div class="day-card">
-                        <h4>Day 3: Links & Images</h4>
-                        <p>Hyperlinks, image tags, image maps</p>
-                        <a href="https://www.w3schools.com/html/html_links.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
-                    <div class="day-card">
-                        <h4>Day 4: Tables & Lists</h4>
-                        <p>Build tables, merge cells, ordered/unordered lists</p>
-                        <a href="https://www.w3schools.com/html/html_tables.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
+                    <div class="day-card"><h4>Day 1: Basic Structure</h4><p>HTML tags, elements, attributes, page structure</p><a href="https://www.w3schools.com/html/html_intro.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
+                    <div class="day-card"><h4>Day 2: Text & Formatting</h4><p>Headings, paragraphs, lists, bold, italic</p><a href="https://www.w3schools.com/html/html_basic.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
+                    <div class="day-card"><h4>Day 3: Links & Images</h4><p>Hyperlinks, image tags, image maps</p><a href="https://www.w3schools.com/html/html_links.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
+                    <div class="day-card"><h4>Day 4: Tables & Lists</h4><p>Build tables, merge cells, ordered/unordered lists</p><a href="https://www.w3schools.com/html/html_tables.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
                 </div>
             </div>
-
             <div class="week">
                 <h3>📅 Week 2: Forms & Media</h3>
                 <div class="day-grid">
-                    <div class="day-card">
-                        <h4>Day 5: HTML Forms</h4>
-                        <p>Input types, labels, buttons, attributes</p>
-                        <a href="https://www.w3schools.com/html/html_forms.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
-                    <div class="day-card">
-                        <h4>Day 6: Form Input Types</h4>
-                        <p>Text, email, password, radio, checkbox, submit</p>
-                        <a href="https://www.w3schools.com/html/html_form_input_types.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
-                    <div class="day-card">
-                        <h4>Day 7: Video & Audio</h4>
-                        <p>Embed YouTube, use video/audio tags</p>
-                        <a href="https://www.w3schools.com/html/html_media.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
-                    <div class="day-card">
-                        <h4>Day 8: HTML APIs</h4>
-                        <p>Geolocation, drag/drop, local storage</p>
-                        <a href="https://www.w3schools.com/html/html5_geolocation.asp" target="_blank">▶ Start Tutorial →</a>
-                        <label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label>
-                    </div>
+                    <div class="day-card"><h4>Day 5: HTML Forms</h4><p>Input types, labels, buttons, attributes</p><a href="https://www.w3schools.com/html/html_forms.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
+                    <div class="day-card"><h4>Day 6: Form Input Types</h4><p>Text, email, password, radio, checkbox, submit</p><a href="https://www.w3schools.com/html/html_form_input_types.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
+                    <div class="day-card"><h4>Day 7: Video & Audio</h4><p>Embed YouTube, use video/audio tags</p><a href="https://www.w3schools.com/html/html_media.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
+                    <div class="day-card"><h4>Day 8: HTML APIs</h4><p>Geolocation, drag/drop, local storage</p><a href="https://www.w3schools.com/html/html5_geolocation.asp" target="_blank">▶ Start Tutorial →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="1" onchange="updateProgress()"> Mark Complete</label></div>
                 </div>
             </div>
-
             <div class="quiz-box">
                 <h3>📝 HTML Quiz — Test Yourself</h3>
-                <div class="quiz-question">
-                    <p>1. Which HTML tag is used to create a hyperlink?</p>
-                    <button onclick="checkAnswer(this, 'a')">A) &lt;link&gt;</button>
-                    <button onclick="checkAnswer(this, 'b')">B) &lt;a&gt;</button>
-                    <button onclick="checkAnswer(this, 'c')">C) &lt;href&gt;</button>
-                    <div class="answer"></div>
-                </div>
-                <div class="quiz-question">
-                    <p>2. What attribute specifies the destination of a link?</p>
-                    <button onclick="checkAnswer(this, 'a')">A) src</button>
-                    <button onclick="checkAnswer(this, 'b')">B) url</button>
-                    <button onclick="checkAnswer(this, 'c')">C) href</button>
-                    <div class="answer"></div>
-                </div>
-                <div class="quiz-question">
-                    <p>3. Which input type creates a text field for email?</p>
-                    <button onclick="checkAnswer(this, 'a')">A) &lt;input type="email"&gt;</button>
-                    <button onclick="checkAnswer(this, 'b')">B) &lt;input type="text"&gt;</button>
-                    <button onclick="checkAnswer(this, 'c')">C) &lt;email&gt;</button>
-                    <div class="answer"></div>
-                </div>
+                <div class="quiz-question"><p>1. Which HTML tag is used to create a hyperlink?</p><button onclick="checkAnswer(this, 'b')">A) &lt;link&gt;</button><button onclick="checkAnswer(this, 'b')">B) &lt;a&gt;</button><button onclick="checkAnswer(this, 'b')">C) &lt;href&gt;</button><div class="answer"></div></div>
+                <div class="quiz-question"><p>2. What attribute specifies the destination of a link?</p><button onclick="checkAnswer(this, 'c')">A) src</button><button onclick="checkAnswer(this, 'c')">B) url</button><button onclick="checkAnswer(this, 'c')">C) href</button><div class="answer"></div></div>
+                <div class="quiz-question"><p>3. Which input type creates a text field for email?</p><button onclick="checkAnswer(this, 'a')">A) &lt;input type="email"&gt;</button><button onclick="checkAnswer(this, 'a')">B) &lt;input type="text"&gt;</button><button onclick="checkAnswer(this, 'a')">C) &lt;email&gt;</button><div class="answer"></div></div>
                 <a href="https://www.w3schools.com/html/html_quiz.asp" target="_blank" class="btn">Take Full HTML Quiz →</a>
             </div>
-
-            <div class="project-card">
-                <h3>🎯 Mini Project: Build Your First Web Page</h3>
-                <p>Create a personal bio page with: heading, paragraph, image, list, and a link to your favorite website.</p>
-                <p><strong>Try it now:</strong> <a href="https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default" target="_blank" style="color:#f59e0b;">Open HTML Simulator →</a></p>
-            </div>
+            <div class="project-card"><h3>🎯 Mini Project: Build Your First Web Page</h3><p>Create a personal bio page with: heading, paragraph, image, list, and a link to your favorite website.</p><a href="https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default" target="_blank" class="btn">Open HTML Simulator →</a></div>
         </div>
     </div>
 
@@ -363,39 +298,24 @@
         </div>
         <div class="module-content">
             <p><strong>What you'll learn:</strong> Style your pages with colors, fonts, layouts, animations, and responsive design.</p>
-            
-            <div class="week">
-                <h3>📅 Week 3: CSS Basics</h3>
-                <div class="day-grid">
-                    <div class="day-card"><h4>Day 9: CSS Syntax & Selectors</h4><a href="https://www.w3schools.com/css/css_syntax.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 10: Colors & Backgrounds</h4><a href="https://www.w3schools.com/css/css_colors.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 11: Box Model</h4><a href="https://www.w3schools.com/css/css_boxmodel.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 12: Text & Fonts</h4><a href="https://www.w3schools.com/css/css_text.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                </div>
-            </div>
-
-            <div class="week">
-                <h3>📅 Week 4: Layout & Responsive</h3>
-                <div class="day-grid">
-                    <div class="day-card"><h4>Day 13: Flexbox</h4><a href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 14: CSS Grid</h4><a href="https://www.w3schools.com/css/css_grid.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 15: Positioning</h4><a href="https://www.w3schools.com/css/css_positioning.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 16: Media Queries</h4><a href="https://www.w3schools.com/css/css_rwd_mediaqueries.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
-                </div>
-            </div>
-
-            <div class="quiz-box">
-                <h3>📝 CSS Quick Quiz</h3>
-                <div class="quiz-question"><p>1. How do you select an element with id="header"?</p><button onclick="checkAnswer(this, 'a')">A) .header</button><button onclick="checkAnswer(this, 'b')">B) #header</button><button onclick="checkAnswer(this, 'c')">C) header</button><div class="answer"></div></div>
-                <div class="quiz-question"><p>2. Which property changes the text color?</p><button onclick="checkAnswer(this, 'a')">A) text-color</button><button onclick="checkAnswer(this, 'b')">B) color</button><button onclick="checkAnswer(this, 'c')">C) font-color</button><div class="answer"></div></div>
+            <div class="week"><h3>📅 Week 3: CSS Basics</h3><div class="day-grid">
+                <div class="day-card"><h4>Day 9: CSS Syntax & Selectors</h4><a href="https://www.w3schools.com/css/css_syntax.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 10: Colors & Backgrounds</h4><a href="https://www.w3schools.com/css/css_colors.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 11: Box Model</h4><a href="https://www.w3schools.com/css/css_boxmodel.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 12: Text & Fonts</h4><a href="https://www.w3schools.com/css/css_text.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+            </div></div>
+            <div class="week"><h3>📅 Week 4: Layout & Responsive</h3><div class="day-grid">
+                <div class="day-card"><h4>Day 13: Flexbox</h4><a href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 14: CSS Grid</h4><a href="https://www.w3schools.com/css/css_grid.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 15: Positioning</h4><a href="https://www.w3schools.com/css/css_positioning.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 16: Media Queries</h4><a href="https://www.w3schools.com/css/css_rwd_mediaqueries.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="2" onchange="updateProgress()"> Mark</label></div>
+            </div></div>
+            <div class="quiz-box"><h3>📝 CSS Quick Quiz</h3>
+                <div class="quiz-question"><p>1. How do you select an element with id="header"?</p><button onclick="checkAnswer(this, 'b')">A) .header</button><button onclick="checkAnswer(this, 'b')">B) #header</button><button onclick="checkAnswer(this, 'b')">C) header</button><div class="answer"></div></div>
+                <div class="quiz-question"><p>2. Which property changes the text color?</p><button onclick="checkAnswer(this, 'b')">A) text-color</button><button onclick="checkAnswer(this, 'b')">B) color</button><button onclick="checkAnswer(this, 'b')">C) font-color</button><div class="answer"></div></div>
                 <a href="https://www.w3schools.com/css/css_quiz.asp" target="_blank" class="btn">Take Full CSS Quiz →</a>
             </div>
-
-            <div class="project-card">
-                <h3>🎯 Mini Project: Style Your Bio Page</h3>
-                <p>Add CSS to your HTML page: change background, font, add a flexbox layout, make it responsive on mobile.</p>
-                <a href="https://www.w3schools.com/css/tryit.asp?filename=trycss_default" target="_blank" class="btn">Open CSS Simulator →</a>
-            </div>
+            <div class="project-card"><h3>🎯 Mini Project: Style Your Bio Page</h3><p>Add CSS to your HTML page: change background, font, add a flexbox layout, make it responsive on mobile.</p><a href="https://www.w3schools.com/css/tryit.asp?filename=trycss_default" target="_blank" class="btn">Open CSS Simulator →</a></div>
         </div>
     </div>
 
@@ -407,21 +327,15 @@
         </div>
         <div class="module-content">
             <p><strong>What you'll learn:</strong> Make pages interactive — handle clicks, change content, validate forms, fetch data.</p>
-            
-            <div class="week">
-                <h3>📅 Week 5: JS Fundamentals</h3>
-                <div class="day-grid">
-                    <div class="day-card"><h4>Day 17: Variables & Data Types</h4><a href="https://www.w3schools.com/js/js_variables.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 18: Functions & Events</h4><a href="https://www.w3schools.com/js/js_functions.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 19: DOM Manipulation</h4><a href="https://www.w3schools.com/js/js_htmldom.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 20: Form Validation</h4><a href="https://www.w3schools.com/js/js_validation.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
-                </div>
-            </div>
-
-            <div class="quiz-box">
-                <h3>📝 JavaScript Quick Quiz</h3>
-                <div class="quiz-question"><p>1. How do you write "Hello World" in an alert box?</p><button onclick="checkAnswer(this, 'a')">A) alert("Hello World")</button><button onclick="checkAnswer(this, 'b')">B) msg("Hello World")</button><button onclick="checkAnswer(this, 'c')">C) alertBox("Hello World")</button><div class="answer"></div></div>
-                <div class="quiz-question"><p>2. Which function selects an element by its ID?</p><button onclick="checkAnswer(this, 'a')">A) querySelector()</button><button onclick="checkAnswer(this, 'b')">B) getElementById()</button><button onclick="checkAnswer(this, 'c')">C) getElement()</button><div class="answer"></div></div>
+            <div class="week"><h3>📅 Week 5: JS Fundamentals</h3><div class="day-grid">
+                <div class="day-card"><h4>Day 17: Variables & Data Types</h4><a href="https://www.w3schools.com/js/js_variables.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 18: Functions & Events</h4><a href="https://www.w3schools.com/js/js_functions.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 19: DOM Manipulation</h4><a href="https://www.w3schools.com/js/js_htmldom.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 20: Form Validation</h4><a href="https://www.w3schools.com/js/js_validation.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="3" onchange="updateProgress()"> Mark</label></div>
+            </div></div>
+            <div class="quiz-box"><h3>📝 JavaScript Quick Quiz</h3>
+                <div class="quiz-question"><p>1. How do you write "Hello World" in an alert box?</p><button onclick="checkAnswer(this, 'a')">A) alert("Hello World")</button><button onclick="checkAnswer(this, 'a')">B) msg("Hello World")</button><button onclick="checkAnswer(this, 'a')">C) alertBox("Hello World")</button><div class="answer"></div></div>
+                <div class="quiz-question"><p>2. Which function selects an element by its ID?</p><button onclick="checkAnswer(this, 'b')">A) querySelector()</button><button onclick="checkAnswer(this, 'b')">B) getElementById()</button><button onclick="checkAnswer(this, 'b')">C) getElement()</button><div class="answer"></div></div>
                 <a href="https://www.w3schools.com/js/js_quiz.asp" target="_blank" class="btn">Take Full JS Quiz →</a>
             </div>
         </div>
@@ -435,20 +349,14 @@
         </div>
         <div class="module-content">
             <p><strong>What you'll learn:</strong> Store, retrieve, and manage data in databases. Essential for backend development.</p>
-            
-            <div class="week">
-                <h3>📅 Week 6: SQL Essentials</h3>
-                <div class="day-grid">
-                    <div class="day-card"><h4>Day 21: SELECT & WHERE</h4><a href="https://www.w3schools.com/sql/sql_select.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 22: INSERT, UPDATE, DELETE</h4><a href="https://www.w3schools.com/sql/sql_insert.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 23: JOIN Tables</h4><a href="https://www.w3schools.com/sql/sql_join.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 24: GROUP BY & ORDER BY</h4><a href="https://www.w3schools.com/sql/sql_groupby.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
-                </div>
-            </div>
-
-            <div class="quiz-box">
-                <h3>📝 SQL Quick Quiz</h3>
-                <div class="quiz-question"><p>1. Which SQL statement extracts data from a database?</p><button onclick="checkAnswer(this, 'a')">A) EXTRACT</button><button onclick="checkAnswer(this, 'b')">B) SELECT</button><button onclick="checkAnswer(this, 'c')">C) GET</button><div class="answer"></div></div>
+            <div class="week"><h3>📅 Week 6: SQL Essentials</h3><div class="day-grid">
+                <div class="day-card"><h4>Day 21: SELECT & WHERE</h4><a href="https://www.w3schools.com/sql/sql_select.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 22: INSERT, UPDATE, DELETE</h4><a href="https://www.w3schools.com/sql/sql_insert.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 23: JOIN Tables</h4><a href="https://www.w3schools.com/sql/sql_join.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 24: GROUP BY & ORDER BY</h4><a href="https://www.w3schools.com/sql/sql_groupby.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="4" onchange="updateProgress()"> Mark</label></div>
+            </div></div>
+            <div class="quiz-box"><h3>📝 SQL Quick Quiz</h3>
+                <div class="quiz-question"><p>1. Which SQL statement extracts data from a database?</p><button onclick="checkAnswer(this, 'b')">A) EXTRACT</button><button onclick="checkAnswer(this, 'b')">B) SELECT</button><button onclick="checkAnswer(this, 'b')">C) GET</button><div class="answer"></div></div>
                 <a href="https://www.w3schools.com/sql/sql_quiz.asp" target="_blank" class="btn">Take Full SQL Quiz →</a>
             </div>
         </div>
@@ -462,20 +370,14 @@
         </div>
         <div class="module-content">
             <p><strong>What you'll learn:</strong> Server-side programming, database integration, user login systems, and dynamic content.</p>
-            
-            <div class="week">
-                <h3>📅 Week 7: PHP Backend</h3>
-                <div class="day-grid">
-                    <div class="day-card"><h4>Day 25: PHP Syntax & Variables</h4><a href="https://www.w3schools.com/php/php_syntax.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 26: Forms & GET/POST</h4><a href="https://www.w3schools.com/php/php_forms.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 27: Connect to MySQL</h4><a href="https://www.w3schools.com/php/php_mysql_connect.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
-                    <div class="day-card"><h4>Day 28: Sessions & Login</h4><a href="https://www.w3schools.com/php/php_sessions.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
-                </div>
-            </div>
-
-            <div class="quiz-box">
-                <h3>📝 PHP Quick Quiz</h3>
-                <div class="quiz-question"><p>1. PHP files have what extension?</p><button onclick="checkAnswer(this, 'a')">A) .html</button><button onclick="checkAnswer(this, 'b')">B) .php</button><button onclick="checkAnswer(this, 'c')">C) .js</button><div class="answer"></div></div>
+            <div class="week"><h3>📅 Week 7: PHP Backend</h3><div class="day-grid">
+                <div class="day-card"><h4>Day 25: PHP Syntax & Variables</h4><a href="https://www.w3schools.com/php/php_syntax.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 26: Forms & GET/POST</h4><a href="https://www.w3schools.com/php/php_forms.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 27: Connect to MySQL</h4><a href="https://www.w3schools.com/php/php_mysql_connect.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
+                <div class="day-card"><h4>Day 28: Sessions & Login</h4><a href="https://www.w3schools.com/php/php_sessions.asp" target="_blank">Start →</a><label class="checkbox-label"><input type="checkbox" class="progress" data-module="5" onchange="updateProgress()"> Mark</label></div>
+            </div></div>
+            <div class="quiz-box"><h3>📝 PHP Quick Quiz</h3>
+                <div class="quiz-question"><p>1. PHP files have what extension?</p><button onclick="checkAnswer(this, 'b')">A) .html</button><button onclick="checkAnswer(this, 'b')">B) .php</button><button onclick="checkAnswer(this, 'b')">C) .js</button><div class="answer"></div></div>
                 <a href="https://www.w3schools.com/php/php_quiz.asp" target="_blank" class="btn">Take Full PHP Quiz →</a>
             </div>
         </div>
@@ -488,21 +390,9 @@
             <span class="hours">Complete to earn certification</span>
         </div>
         <div class="module-content" id="finalProjects">
-            <div class="project-card" style="border-color:#04AA6D;">
-                <h3>📁 Project 1: Personal Portfolio</h3>
-                <p>Build a responsive portfolio with HTML, CSS, and JS. Include navigation, gallery, contact form.</p>
-                <a href="https://www.w3schools.com/w3css/w3css_templates.asp" target="_blank" class="btn">Use W3Schools Template →</a>
-            </div>
-            <div class="project-card" style="border-color:#04AA6D;">
-                <h3>📝 Project 2: Blog with Database</h3>
-                <p>Create a blog where users can post, edit, delete articles. Uses PHP + MySQL.</p>
-                <a href="https://www.w3schools.com/php/php_mysql_crud.asp" target="_blank" class="btn">PHP CRUD Tutorial →</a>
-            </div>
-            <div class="project-card" style="border-color:#04AA6D;">
-                <h3>🔐 Project 3: Login System</h3>
-                <p>Build secure registration/login with password hashing and session management.</p>
-                <a href="https://www.w3schools.com/php/php_mysql_login.asp" target="_blank" class="btn">Login System Tutorial →</a>
-            </div>
+            <div class="project-card"><h3>📁 Project 1: Personal Portfolio</h3><p>Build a responsive portfolio with HTML, CSS, and JS. Include navigation, gallery, contact form.</p><a href="https://www.w3schools.com/w3css/w3css_templates.asp" target="_blank" class="btn">Use W3Schools Template →</a></div>
+            <div class="project-card"><h3>📝 Project 2: Blog with Database</h3><p>Create a blog where users can post, edit, delete articles. Uses PHP + MySQL.</p><a href="https://www.w3schools.com/php/php_mysql_crud.asp" target="_blank" class="btn">PHP CRUD Tutorial →</a></div>
+            <div class="project-card"><h3>🔐 Project 3: Login System</h3><p>Build secure registration/login with password hashing and session management.</p><a href="https://www.w3schools.com/php/php_mysql_login.asp" target="_blank" class="btn">Login System Tutorial →</a></div>
         </div>
     </div>
 </div>
@@ -514,53 +404,50 @@
 </footer>
 
 <script>
-    // Toggle modules open/closed
     function toggleModule(moduleId) {
-        let module = document.getElementById('module' + moduleId);
+        let module;
         if (moduleId === 99) {
-            module = document.getElementById('finalProjects').parentElement;
+            module = document.querySelector('#finalProjects').parentElement;
+        } else {
+            module = document.getElementById('module' + moduleId);
         }
         module.classList.toggle('open');
     }
 
-    // Quiz answer checker
-    function checkAnswer(button, correct) {
+    function checkAnswer(button, correctLetter) {
         const parent = button.parentElement;
         const answerDiv = parent.querySelector('.answer');
-        const selected = button.textContent.charAt(0).toLowerCase();
-        
+        const clickedLetter = button.textContent.charAt(0).toLowerCase();
         answerDiv.classList.remove('correct', 'wrong');
-        
-        if (selected === correct) {
-            answerDiv.textContent = '✅ Correct! ' + (correct === 'b' ? (parent.innerHTML.includes('href') ? 'href is the right attribute.' : (parent.innerHTML.includes('#header') ? '#header selects by ID.' : (parent.innerHTML.includes('alert') ? 'alert() shows popups.' : (parent.innerHTML.includes('getElementById') ? 'getElementById() is the method.' : (parent.innerHTML.includes('SELECT') ? 'SELECT retrieves data.' : '.php is correct.')))) : 'Well done!');
+        if (clickedLetter === correctLetter) {
+            answerDiv.textContent = '✅ Correct!';
             answerDiv.classList.add('correct');
         } else {
             let correctAnswer = '';
-            if (parent.innerHTML.includes('href')) correctAnswer = 'B) &lt;a&gt;';
-            else if (parent.innerHTML.includes('#header')) correctAnswer = 'B) #header';
-            else if (parent.innerHTML.includes('alert')) correctAnswer = 'A) alert("Hello World")';
-            else if (parent.innerHTML.includes('getElementById')) correctAnswer = 'B) getElementById()';
-            else if (parent.innerHTML.includes('SELECT')) correctAnswer = 'B) SELECT';
-            else if (parent.innerHTML.includes('.php')) correctAnswer = 'B) .php';
-            else if (parent.innerHTML.includes('color')) correctAnswer = 'B) color';
+            const questionText = parent.innerText;
+            if (questionText.includes('hyperlink')) correctAnswer = 'B) <a>';
+            else if (questionText.includes('destination of a link')) correctAnswer = 'C) href';
+            else if (questionText.includes('email')) correctAnswer = 'A) <input type="email">';
+            else if (questionText.includes('id="header"')) correctAnswer = 'B) #header';
+            else if (questionText.includes('text color')) correctAnswer = 'B) color';
+            else if (questionText.includes('alert box')) correctAnswer = 'A) alert("Hello World")';
+            else if (questionText.includes('selects an element by its ID')) correctAnswer = 'B) getElementById()';
+            else if (questionText.includes('extracts data')) correctAnswer = 'B) SELECT';
+            else if (questionText.includes('PHP files')) correctAnswer = 'B) .php';
+            else correctAnswer = 'Check the W3Schools tutorial';
             answerDiv.textContent = '❌ Incorrect. Correct answer: ' + correctAnswer;
             answerDiv.classList.add('wrong');
         }
     }
 
-    // Progress tracking with localStorage
     function updateProgress() {
         const checkboxes = document.querySelectorAll('.progress');
         let total = checkboxes.length;
         let checked = 0;
-        checkboxes.forEach(cb => {
-            if (cb.checked) checked++;
-        });
+        checkboxes.forEach(cb => { if (cb.checked) checked++; });
         let percent = Math.round((checked / total) * 100);
         document.getElementById('progressFill').style.width = percent + '%';
         document.getElementById('progressText').innerHTML = percent + '% Complete — ' + checked + '/' + total + ' lessons done. Keep crushing it, bro!';
-        
-        // Save to localStorage
         const states = {};
         checkboxes.forEach((cb, idx) => { states[idx] = cb.checked; });
         localStorage.setItem('courseProgress', JSON.stringify(states));
@@ -571,9 +458,7 @@
         if (saved) {
             const states = JSON.parse(saved);
             const checkboxes = document.querySelectorAll('.progress');
-            checkboxes.forEach((cb, idx) => {
-                if (states[idx]) cb.checked = true;
-            });
+            checkboxes.forEach((cb, idx) => { if (states[idx]) cb.checked = true; });
             updateProgress();
         }
     }
@@ -587,7 +472,6 @@
         }
     }
 
-    // Open first module by default
     document.addEventListener('DOMContentLoaded', function() {
         loadProgress();
         document.getElementById('module1').classList.add('open');
